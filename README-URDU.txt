@@ -1,22 +1,28 @@
-KHAS MOBILES — React + Vite Starter
+KHAS MOBILES — PREMIUM WEBSITE PACKAGE
 
-یہ نئی کوڈنگ والی ویب سائٹ کا ابتدائی فرنٹ اینڈ ہے۔
-ٹیکنالوجی: React, JavaScript, CSS, Vite
+یہ نئی پریمیم ویب سائٹ کا Static Front-End پیکج ہے۔
 
-اہم:
-- یہ ابھی مکمل live e-commerce backend نہیں ہے۔
-- اس ورژن میں responsive premium storefront، category filters، sample cards، cart UI اور WhatsApp order handoff شامل ہیں۔
-- نمونہ پروڈکٹس اصل اسٹاک یا اصل قیمتیں نہیں ہیں۔
-- Database، محفوظ Admin Panel، حقیقی آرڈر اسٹوریج، customer accounts، payments اور inventory اگلے مراحل میں شامل ہوں گے۔
-- Cloudflare Pages build settings:
-  Build command: npm run build
-  Build output directory: dist
-  Root directory: /
+اس پیکج میں:
+- Premium orange / white / charcoal visual direction with restrained green accents
+- Existing KHAS logo file preserved in assets/khas-logo.jpg
+- Responsive home page, category grid, shop, search and category filters
+- Demo product showcase cards (not confirmed stock or prices)
+- Working browser-side cart and WhatsApp enquiry handoff
+- Correct business address, domain reference and WhatsApp number
 
-مقامی طور پر چلانے کے لیے:
-1) Node.js LTS انسٹال کریں
-2) اس فولڈر میں Terminal کھولیں
-3) npm install
-4) npm run dev
+اہم وضاحت:
+1) اس ورژن میں اصل مصنوعات کی تصاویر اور تصدیق شدہ قیمتیں شامل نہیں؛ کارڈز ڈیمو شوکیس ہیں۔
+2) Cart براؤزر میں عارضی طور پر کام کرتا ہے۔ آرڈر ڈیٹا کسی محفوظ Database میں محفوظ نہیں ہوتا۔
+3) Secure Admin Panel، Database، order management، online payment اور persistent checkout اگلے مرحلے میں Backend کے ساتھ بنانا ہوں گے۔ انہیں اس Static ورژن میں موجود نہ سمجھیں۔
+4) ابھی اصل GitHub repository کی فائلیں حذف نہ کریں۔ پہلے ZIP extract کریں، پھر ہماری رہنمائی کے مطابق نئی فائلیں upload/commit کریں۔
 
-لوگو: پچھلے پیکیج سے اصل لوگو شامل کیا گیا ہے۔
+فائلیں:
+- index.html
+- style.css
+- app.js
+- assets/khas-logo.jpg
+
+Domain: www.khasmobiles.com
+WhatsApp: +92 300 8663550
+Address: Shop #23, Ground Floor, Haram City Plaza, Satiana Road, Faisalabad, Pakistan
+Email: khasmobiles23@gmail.com
